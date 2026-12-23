@@ -2,7 +2,7 @@
 	"name": "mta-open-data-2024",
 	"version": "0.1.0",
 	"private": false,
-	"homepage": "https://www.joshmleslie.github.io/mta-open-data-2024",
+	"homepage": "/apps/mta-open-data-2024",
 	"dependencies": {
 		"@emotion/react": "^11.13.3",
 		"@emotion/styled": "^11.13.0",
